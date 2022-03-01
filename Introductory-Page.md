@@ -1,0 +1,1 @@
+For this assignment, we will be creating a web application for a college. This web application will display information about the college and all the courses available. The application should allow the students to press on one of the courses and then showing information regarding that specific course.
