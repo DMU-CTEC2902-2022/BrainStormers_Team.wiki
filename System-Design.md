@@ -1,0 +1,1 @@
+For this assignment, we will be creating the designs for the system. We will be creating a class diagram, ERD.
