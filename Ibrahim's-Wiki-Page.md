@@ -1,1 +1,1 @@
-For this Project, I will work as a developer and develop a web application according to the design and diagram suggested by the Co-ordinator/System Analyst. after making changes to the code I will commit and push the code into the GitHub. 
+For this Project, I will work as a developer and develop a web application according to the design and diagrams suggested by the Co-ordinator/System Analyst. After making changes to the code I will commit and push the code into the GitHub. 
