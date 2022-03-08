@@ -5,3 +5,10 @@ The project objectives:
 * Create a full set of draft designs and diagrams
 * Create the final set of designs and diagrams
 * Create the web application on Visual Studio
+
+Requirements for the assignment:
+
+* The analysts need to have made a set of designs and diagrams for the developers to use
+* The coordinators to make sure the GitHub repositories is all tidy and up to date
+* The web application must have a database in the back end for the developers
+* The web application must allow the students to explore the courses
