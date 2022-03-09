@@ -1,1 +1,1 @@
-I will be the System cordinator/
+I will be the System coordinator/analyst for this project. 
