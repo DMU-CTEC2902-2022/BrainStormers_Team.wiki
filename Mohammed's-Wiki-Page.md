@@ -8,4 +8,4 @@ Today I have cloned the repositories to visual studio and also created my branch
 
 08/03/2022
 
-I have created a set of system draft diagrams on paper of what the pages could potentially look like and have made a basic use case diagram. I will improve the basic diagram, this is only a draft. Abdullah is producing a draft class diagram and potentially ERD (Entity Relationship Diagram).
+I have created a set of system draft diagrams on paper of what the pages could potentially look like and have made a basic use case diagram. I will improve the basic diagram, this is only a draft. Abdullah is producing a draft class diagram and a potential ERD (Entity Relationship Diagram).
