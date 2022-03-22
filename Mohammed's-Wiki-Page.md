@@ -13,3 +13,8 @@ I have created a set of system draft diagrams on paper of what the pages could p
 15/03/2022
 
 I have improved my system draft diagram and transferred them over to Microsoft word. I've also improved my use case draft and put them on Enterprise Architect.
+
+22/03/2022
+
+I have completed the system design on Microsoft word and put it on the system design wiki page. I've also finished the use case diagram on Enterprise Architect and put it also on the system design wiki page.
+
