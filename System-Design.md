@@ -10,4 +10,9 @@ These are the draft diagrams that the system analysts have created so far which 
 
 ![image](https://user-images.githubusercontent.com/98628881/159503759-29e15500-0f77-4846-ab95-43a5b227ff7b.png)
 
+![image](https://user-images.githubusercontent.com/98628881/159512712-4040e80b-53a5-4aea-a637-a49b4e3ab683.png)
+
+![image](https://user-images.githubusercontent.com/98628881/159512753-e2323897-2003-410d-8576-a7e2f9d7bdc3.png)
+
+
 
