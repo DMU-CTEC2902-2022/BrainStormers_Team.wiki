@@ -4,7 +4,10 @@ These are the draft diagrams that the system analysts have created so far which 
 ![8B80CB2B-B0A1-46DA-AB14-8A17C804C46C](https://user-images.githubusercontent.com/98628881/157631102-af25ce27-311d-43d7-ac74-d1e79787cf81.jpeg)
 ![CCB9351E-36D1-4504-9B1D-E9B75CB20637](https://user-images.githubusercontent.com/98628881/157631122-0e592eea-4222-4262-8a0e-9206d6ca2ce3.jpeg)
 
-![image](https://user-images.githubusercontent.com/98628881/159502532-c11837fa-c92f-4cb6-a668-9dc5dfc3b16f.png)
+![image](https://user-images.githubusercontent.com/98628881/159503665-6025de46-826e-4dd0-abb7-c91f4db56923.png)
 
-![image](https://user-images.githubusercontent.com/98628881/159502702-9106c1b4-c36b-4ec7-ab49-e77e111ff6f9.png)
+![image](https://user-images.githubusercontent.com/98628881/159503708-3f21d536-73f9-4d54-86a8-19e43e1ffa32.png)
+
+![image](https://user-images.githubusercontent.com/98628881/159503759-29e15500-0f77-4846-ab95-43a5b227ff7b.png)
+
 
