@@ -1,4 +1,5 @@
 Tasks and objectives as a developers:
+
 For this Project, I will work as a developer and develop a web application according to the design and diagrams suggested by the Co-ordinator/System Analyst. After making changes to the code I will commit and push the code into the GitHub. For the assignment I have to make project on Visual studio on MVC and code the Models which will be the backend design, views which is the front end design and controllers with are the communication bridge between the models and views and controls the functionality of views. Each update will be pushed into the GitHub and reviewed by the analyst to make it as flawless and appropriate as possible.
 
 Weekly Progress:
