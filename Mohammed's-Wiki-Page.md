@@ -1,6 +1,6 @@
 Mohammed Hammaad
 
-For the assignment, I will be the System analyst/coordinator. This will consist me of designing, modelling and analyzing the system. I will also be assigning any new issue to the developer. I will need to make the GitHub project information all up to date and tidy. I will be creating use case diagrams and so on which will need to match the system. 
+For the assignment, I will be the System analyst/coordinator. This will consist me of designing, modelling and analyzing the system. I will also be assigning any new issue to the developer. I will need to make the GitHub project information all up to date and tidy. I will be creating use case diagrams, system design, class diagrams and so on which will need to match the system. The designs will allow the developer to create the web application as the design will guide him.
 
 24/02/2022
 
