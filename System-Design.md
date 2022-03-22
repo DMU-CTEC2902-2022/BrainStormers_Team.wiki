@@ -1,4 +1,4 @@
-These are the draft diagrams that the system analysts have created so far which are the draft system design and use case diagram.
+These are the draft diagrams that the system analysts/coordinators have created so far which are the draft system design and use case diagram.
 
 ![CEA61E49-EB5D-4571-991E-58E25BA9D298](https://user-images.githubusercontent.com/98628881/157631066-c3f3809e-8b3e-47fe-b5c0-f30ad0d6c68d.jpeg)
 ![8B80CB2B-B0A1-46DA-AB14-8A17C804C46C](https://user-images.githubusercontent.com/98628881/157631102-af25ce27-311d-43d7-ac74-d1e79787cf81.jpeg)
