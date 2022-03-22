@@ -12,6 +12,9 @@ These are the draft diagrams that the system analysts/coordinators have created 
 
 ![image](https://user-images.githubusercontent.com/98628881/159512712-4040e80b-53a5-4aea-a637-a49b4e3ab683.png)
 
+![image](https://user-images.githubusercontent.com/98628881/159569852-b344774c-b4c0-4d7e-ae03-e534f5351344.png)
+
+
 ![image](https://user-images.githubusercontent.com/98628881/159512753-e2323897-2003-410d-8576-a7e2f9d7bdc3.png)
 
 
