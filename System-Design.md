@@ -9,6 +9,9 @@ College course page design
 Application design page
 ![image](https://user-images.githubusercontent.com/98628881/159503759-29e15500-0f77-4846-ab95-43a5b227ff7b.png)
 
+Application design page
+![image](https://user-images.githubusercontent.com/98628881/160480976-5d7eb6d0-0953-4cd3-b347-8b7001c7fd76.png)
+
 
 Use Case Diagram
 ![image](https://user-images.githubusercontent.com/98628881/159512712-4040e80b-53a5-4aea-a637-a49b4e3ab683.png)
