@@ -1,11 +1,14 @@
 These are the system designs created by the analyst/coordinator for the developer.
 
+Home page system design
 ![image](https://user-images.githubusercontent.com/98628881/160480284-6c54f0ba-99bd-48b4-aa5a-7405d93cf286.png)
 
+College course page design
 ![image](https://user-images.githubusercontent.com/98628881/160480301-1d2339b7-f99e-4e37-be4a-9430a9b3d457.png)
 
-
+Application design page
 ![image](https://user-images.githubusercontent.com/98628881/159503759-29e15500-0f77-4846-ab95-43a5b227ff7b.png)
+
 
 Use Case Diagram
 ![image](https://user-images.githubusercontent.com/98628881/159512712-4040e80b-53a5-4aea-a637-a49b4e3ab683.png)
