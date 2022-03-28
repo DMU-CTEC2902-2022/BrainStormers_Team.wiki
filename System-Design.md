@@ -1,10 +1,8 @@
 These are the system designs created by the analyst/coordinator for the developer.
 
-Web application page design
-![image](https://user-images.githubusercontent.com/98628881/159503665-6025de46-826e-4dd0-abb7-c91f4db56923.png)
+![image](https://user-images.githubusercontent.com/98628881/160480284-6c54f0ba-99bd-48b4-aa5a-7405d93cf286.png)
 
-Course information page design
-![image](https://user-images.githubusercontent.com/98628881/159503708-3f21d536-73f9-4d54-86a8-19e43e1ffa32.png)
+![image](https://user-images.githubusercontent.com/98628881/160480301-1d2339b7-f99e-4e37-be4a-9430a9b3d457.png)
 
 
 ![image](https://user-images.githubusercontent.com/98628881/159503759-29e15500-0f77-4846-ab95-43a5b227ff7b.png)
