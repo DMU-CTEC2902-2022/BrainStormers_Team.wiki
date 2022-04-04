@@ -1,5 +1,9 @@
 These are the system designs created by the analyst/coordinator for the developer.
 
+04/04/2022
+
+We have made changes to the class diagram, the changes are ModuleContent into ModuleCode. We made these as this was a mistake as we didn't look at the assignment properly. 
+
 Home page system design
 ![image](https://user-images.githubusercontent.com/98628881/160480284-6c54f0ba-99bd-48b4-aa5a-7405d93cf286.png)
 
