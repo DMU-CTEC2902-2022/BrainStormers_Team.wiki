@@ -4,6 +4,8 @@ These are the system designs created by the analyst/coordinator for the develope
 
 We have made changes to the class diagram, the changes are ModuleContent into ModuleCode and ModuleName to ModuleTitle. We made these as this was a mistake as we didn't look at the assignment brief properly.
 
+
+
  
 
 Home page system design(created by Mohammed Hammaad)
