@@ -18,3 +18,7 @@ I have improved my system draft diagram and transferred them over to Microsoft w
 
 I have completed the system design on Microsoft word and put it on the system design wiki page. I've also finished the use case diagram on Enterprise Architect and put it also on the system design wiki page.
 
+29/03/2022
+
+I have made changes to my system design by adding another application page to make it look more suitable than before. I've also updated the system design wiki page as me and the other system analyst/coordinator have changed the class diagram to match it to the assignment brief.
+
