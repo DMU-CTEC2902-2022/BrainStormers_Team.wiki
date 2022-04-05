@@ -10,6 +10,7 @@ Today I have cloned the repositories to visual studio and also created my branch
 
 I have created a set of system draft diagrams on paper of what the pages could potentially look like and have made a basic use case diagram. I will improve the basic diagram, this is only a draft. Abdullah is producing a draft class diagram and a potential ERD (Entity Relationship Diagram).
 
+
 15/03/2022
 
 I have improved my system draft diagram and transferred them over to Microsoft word. I've also improved my use case draft and put them on Enterprise Architect.
@@ -21,4 +22,8 @@ I have completed the system design on Microsoft word and put it on the system de
 29/03/2022
 
 I have made changes to my system design by adding another application page to make it look more suitable than before. I've also updated the system design wiki page as me and the other system analyst/coordinator have changed the class diagram to match it to the assignment brief.
+
+06/04/2022
+
+Me and the system analyst have improved the previous ER diagram due to it not being correct. It wasn't correct the other time as it didn't have any attributes and proper labels attached in them.
 
