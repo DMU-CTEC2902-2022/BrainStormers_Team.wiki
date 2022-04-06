@@ -5,6 +5,9 @@ These are the system designs created by the analyst/coordinator for the develope
 We have made changes to the class diagram, the changes are ModuleContent into ModuleCode and ModuleName to ModuleTitle. We made these as this was a mistake as we didn't look at the assignment brief properly.
 
 
+06/04/2022
+
+We have made changes to the ER diagram by adding the attributes to the diagram to make it look more professional. 
 
  
 
@@ -28,12 +31,14 @@ Use Case Diagram(created by Mohammed Hammaad)
 ![image](https://user-images.githubusercontent.com/98628881/159512712-4040e80b-53a5-4aea-a637-a49b4e3ab683.png)
 
 
-Entity Relationship Diagram(created by Abdullah Safdar)
+Improved Entity Relationship Diagram(created by Abdullah Safdar)
 ![image](https://user-images.githubusercontent.com/98628881/159569852-b344774c-b4c0-4d7e-ae03-e534f5351344.png)
 
 
-Class Diagram(created by Abdullah Safdar)
-![image](https://user-images.githubusercontent.com/98628881/159574819-12ee6ae4-4ad3-4f98-bd5e-4355f9230f29.png)
+Improved Class Diagram(created by Abdullah Safdar)
+![image](https://user-images.githubusercontent.com/98628881/161870435-dc9829f6-0364-401a-9ab1-33b184970b4a.png)
+![image](https://user-images.githubusercontent.com/98628881/161870450-e1cc762d-34bf-4371-a9db-5867f65d2fb1.png)
+
 
 
 
