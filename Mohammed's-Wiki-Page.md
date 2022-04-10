@@ -25,5 +25,5 @@ I have made changes to my system design by adding another application page to ma
 
 06/04/2022
 
-Me and the system analyst have improved the previous ER diagram due to it not being correct. It wasn't correct the other time as it didn't have any attributes and proper labels attached in them.
+Me and the system analyst have improved the previous ER diagram due to it not being correct. It wasn't correct the other time as it didn't have any attributes and proper labels attached in them. Me and the other system analyst/coordinator have created the web application wiki page and have started documenting the web application classes and modules.
 
