@@ -9,3 +9,6 @@ I will be the System coordinator/analyst for this project. I will design the sys
 Today I made the draft copy of class diagram as well and also me and Hammad finalize these (ERD, Class Diagram) on Enterprise architect  because draft copies are not accepted and also posted on GitHub successfully.
 
 22/03/22
+I have changed the ERD and add al the details that were missing like attributes.
+
+12/04/22
