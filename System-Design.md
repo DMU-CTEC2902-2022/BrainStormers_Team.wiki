@@ -36,8 +36,8 @@ Improved Entity Relationship Diagram(created by Abdullah Safdar)
 
 
 Improved Class Diagram(created by Abdullah Safdar)
-![image](https://user-images.githubusercontent.com/98628881/161870435-dc9829f6-0364-401a-9ab1-33b184970b4a.png)
-![image](https://user-images.githubusercontent.com/98628881/161870450-e1cc762d-34bf-4371-a9db-5867f65d2fb1.png)
+![image](https://user-images.githubusercontent.com/98628881/163281463-936c7e63-bc61-4d12-9680-d9256078a29d.png)
+
 
 
 
