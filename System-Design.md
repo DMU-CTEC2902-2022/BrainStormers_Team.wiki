@@ -32,7 +32,8 @@ Use Case Diagram(created by Mohammed Hammaad)
 
 
 Improved Entity Relationship Diagram(created by Abdullah Safdar)
-![image](https://user-images.githubusercontent.com/98628881/159569852-b344774c-b4c0-4d7e-ae03-e534f5351344.png)
+![image0 (1)](https://user-images.githubusercontent.com/98628881/163281725-aabcfac1-83e6-47ab-9ef8-fd619bc612ea.jpeg)
+
 
 
 Improved Class Diagram(created by Abdullah Safdar)
