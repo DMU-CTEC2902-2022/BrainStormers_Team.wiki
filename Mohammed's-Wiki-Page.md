@@ -27,3 +27,7 @@ I have made changes to my system design by adding another application page to ma
 
 Me and the system analyst have improved the previous ER diagram due to it not being correct. It wasn't correct the other time as it didn't have any attributes and proper labels attached in them. Me and the other system analyst/coordinator have created the web application wiki page and have started documenting the web application classes and modules.
 
+13/04/2022
+
+I have create a new wiki page named Web application with the help of the other system analyst/coordinator where will name each class with a brief explanation and name the methods involved. We have added issues that the developer has been experiencing such as errors and so on.
+
