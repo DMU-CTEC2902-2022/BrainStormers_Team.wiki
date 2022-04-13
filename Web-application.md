@@ -1,3 +1,5 @@
+The web application wiki page will be where the system analyst/coordinator will name all the classes that are under the model and controller folder, we will give a brief explanation of each class and name all the methods within them.
+
 # Models
   
 In the web application, there are 4 models which are Courses.cs, Modules.cs, Students.cs and StudentsModulesViewModules.cs.
@@ -19,3 +21,5 @@ This class has the attributes for the modules controller class. This class has 3
 
 This class has 2 attributes of Modules and Students which are classes within the Models folder and they also references in this class. These attributes are in the public class named StudentsModulesViewModels. The attributes consist of Modules and Students and their properties are gets and sets. And also they are public. This class is made for the Modules controller and is a auto generated one.
 
+
+# Controllers
