@@ -4,8 +4,18 @@ In the web application, there are 4 models which are Courses.cs, Modules.cs, Stu
 
 ### Courses.cs
 
-This class is for the courses attributes to be held such as CourseID, CourseFee and CourseName. The class has one public class method which contains the 3 attributes. CourseID is an public virtual and is an get and set. The CourseFee is an public virtual int which is also a get and set. And finally the CourseName is an public virtual string and is also an get and set.
+This class is for the courses attributes to be held such as CourseID, CourseFee and CourseName. The class has one public class which contains the 3 attributes. CourseID is an public virtual and is an get and set property. The CourseFee is an public virtual int which is also a get and set property . And finally the CourseName is an public virtual string and is also an get and set property.
 
 ### Modules.cs
 
-This class is the attributes created for the module controller class which we will later discuss about. This class contains 7 variables within one public method. The attributes consist of ModuleID, CourseID, ModuleCode, ModuleTitle, StartDate, EndDate and Courses. The ModuleID has an data variable of public virtual int and is a get and set. The CourseID has a public virtual int as it's data variable and it being an get and set. The ModuleTitle is an public virtual string which is a get and set. The StartDate is a public virtual DateTime which is a get and set. The EndDate is a public virtual string data variable with is being a get and set. And the Courses is a public virtual courses data variable, the reason why it's courses due to it being foreign key to the courses class. 
+This class is the attributes created for the module controller class which we will later discuss about. This class contains 7 variables within multiple properties. The attributes consist of ModuleID, CourseID, ModuleCode, ModuleTitle, StartDate, EndDate and Courses. The ModuleID has an data variable of public virtual int and is a get and set. The CourseID has a public virtual int as it's data variable and it being an get and set. The ModuleTitle is an public virtual string which is a get and set. The StartDate is a public virtual DateTime which is a get and set. The EndDate is a public virtual string data variable with is being a get and set. And the Courses is a public virtual courses data variable, the reason why it's courses due to it being foreign key to the courses class. 
+
+### Students.cs
+
+This class has the attributes for the modules controller class. This class has 3 data variables within 3 properties which is called public class Students. Attributes names are Student ID which is an public integer, FirstName is a public string and finally the LastName is a also a public string. All the attributes are in a auto implemented property of gets and sets.
+
+
+### StudentsModulesViewModels.cs
+
+This class has 2 attributes of Modules and Students which are classes within the Models folder and they also references in this class. These attributes are in the public class named StudentsModulesViewModels. The attributes consist of Modules and Students and their properties are gets and sets. And also they are public. This class is made for the Modules controller and is a auto generated one.
+
