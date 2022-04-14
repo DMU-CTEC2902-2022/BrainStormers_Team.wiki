@@ -27,7 +27,7 @@ This class has 2 attributes of Modules and Students which are classes within the
 
 ### HomeController.cs
 
-This controller is for the homepage for the web application. The public class has three methods, the first method is called public Action Result Index. The action result is the return type for the controller method which is very key for the cod to actually work. Within this method is a return view  
+This controller is for the homepage for the web application. The public class has three methods, the first method is called public Action Result Index. The action result is the return type for the controller method which is very key for the cod to actually work, within this method is a return view. The other method has About instead of the index, this will be where the message will be when viewing the application. Inside the code, there is a view bag message saying "Your application description page". The final method has Contact near the public ActionResult, and there is also a view bag message which says "The contact page". This message will be for when someone selects on contact page in the web application. 
 
 
 ### ModulesController.cs
