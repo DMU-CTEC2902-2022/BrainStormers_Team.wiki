@@ -23,3 +23,16 @@ This class has 2 attributes of Modules and Students which are classes within the
 
 
 # Controllers
+
+
+### HomeController.cs
+
+This controller is for the homepage for the web application. The public class has three methods, the first method is called public Action Result Index. The action result is the return type for the controller method which is very key for the cod to actually work. Within this method is a return view  
+
+
+### ModulesController.cs
+
+
+
+
+
