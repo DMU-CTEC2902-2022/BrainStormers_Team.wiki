@@ -32,6 +32,8 @@ This controller is for the homepage for the web application. The public class ha
 
 ### ModulesController.cs
 
+This is the module controller where the module details will be such as variables, data types and so on. The first method will be the Modules detail, there is a private list in the first line of code to allow the developer to add objects for the modules. There's the attributes such as ModuleCode, ModuleTitle, StartDate and EndDate. They have their data types which are strings for module code and title, and new DateTime for start data and end date. With the data types there is a example of the information that can be written for each attribute such as (2022,2,11).
+
 
 
 
