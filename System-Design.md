@@ -12,11 +12,11 @@ We have made changes to the ER diagram by adding the attributes to the diagram t
  
 
 Home page system design(created by Mohammed Hammaad)
-![image](https://user-images.githubusercontent.com/98628881/160480284-6c54f0ba-99bd-48b4-aa5a-7405d93cf286.png)
+![image](https://user-images.githubusercontent.com/98628881/163509296-2de43423-dfe7-4962-9532-b9c028baf504.png)
 
 
-College course page design(created by Mohammed Hammaad)
-![image](https://user-images.githubusercontent.com/98628881/160480301-1d2339b7-f99e-4e37-be4a-9430a9b3d457.png)
+College Module page design(created by Mohammed Hammaad)
+![image](https://user-images.githubusercontent.com/98628881/163509366-01ee94a0-7182-44ec-892e-d57b6b089c94.png)
 
 
 Application design page(created by Mohammed Hammaad)
@@ -25,6 +25,10 @@ Application design page(created by Mohammed Hammaad)
 
 Application design page(created by Mohammed Hammaad)
 ![image](https://user-images.githubusercontent.com/98628881/160480976-5d7eb6d0-0953-4cd3-b347-8b7001c7fd76.png)
+
+Module Information Page 
+![image](https://user-images.githubusercontent.com/98628881/163509501-cff979c8-ce7a-44fe-9187-ec6ff8cf309a.png)
+
 
 
 Use Case Diagram(created by Mohammed Hammaad)
