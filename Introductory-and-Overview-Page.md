@@ -12,3 +12,5 @@ Requirements for the assignment:
 * The coordinators to make sure the GitHub repositories is all tidy and up to date
 * The web application must have a database in the back end for the developers
 * The web application must allow the students to explore the courses
+
+The vision of this web application to allow a user to check out courses which are suitable to them and enable to them to apply for the one they want to join.
