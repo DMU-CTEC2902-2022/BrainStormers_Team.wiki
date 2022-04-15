@@ -66,3 +66,6 @@ still trying to figure out bootstrap issue and testing is not possible as i have
 another new issue raised, the course id is showing as 0 in all module related files which means if i select course 1 and try to check its modules its not going to show me its own specific modules but all the modules including modules of other courses.
 
 
+15/04/22: 
+
+2 issues are still open, completed the development as similar to analysts documents as possible.
