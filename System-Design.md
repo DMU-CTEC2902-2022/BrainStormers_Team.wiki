@@ -16,7 +16,7 @@ Home page system design(created by Mohammed Hammaad)
 
 
 College Module page design(created by Mohammed Hammaad)
-![image](https://user-images.githubusercontent.com/98628881/163509366-01ee94a0-7182-44ec-892e-d57b6b089c94.png)
+![image](https://user-images.githubusercontent.com/98628881/163509652-2f1b9775-2930-444a-84ef-24edd0508be4.png)
 
 
 Application design page(created by Mohammed Hammaad)
