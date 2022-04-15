@@ -1,1 +1,10 @@
 Development page of the web application
+![Screenshot (3)](https://user-images.githubusercontent.com/98024308/163500153-fb1a4124-7c0d-4933-9124-187ae45dfa39.png)
+![Screenshot (4)](https://user-images.githubusercontent.com/98024308/163500159-f7386fd1-3dea-4360-aca5-693d0060bc2b.png)
+![Screenshot (5)](https://user-images.githubusercontent.com/98024308/163500163-fdbb14b2-e4e0-4c13-b2e8-6225a9e1d0cd.png)
+![Screenshot (6)](https://user-images.githubusercontent.com/98024308/163500166-5a7455f8-467f-40b4-8408-ed1aa568b5ef.png)
+![Screenshot (7)](https://user-images.githubusercontent.com/98024308/163500169-cc5a31dc-8db0-4b39-bf21-5ab78495fd28.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/98024308/163500171-0c78f243-e34d-4a90-a427-252bd2c5bfea.png)
+![Screenshot (9)](https://user-images.githubusercontent.com/98024308/163500174-39ce8a62-f356-4019-9d03-0b04a88346d5.png)
+![Screenshot (1)](https://user-images.githubusercontent.com/98024308/163500176-76c8ff53-3094-45d7-af66-3b1030d39855.png)
+![Screenshot (2)](https://user-images.githubusercontent.com/98024308/163500179-28deab03-8a55-4a16-8480-023209f391bb.png)
