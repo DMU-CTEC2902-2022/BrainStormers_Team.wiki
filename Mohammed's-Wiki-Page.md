@@ -29,5 +29,5 @@ Me and the system analyst have improved the previous ER diagram due to it not be
 
 13/04/2022
 
-I have create a new wiki page named Web application with the help of the other system analyst/coordinator where will name each class with a brief explanation and name the methods involved. We have added issues that the developer has been experiencing such as errors and so on.
+I have create a new wiki page named Web application with the help of the other system analyst/coordinator where will name each class with a brief explanation and name the methods involved. We have added issues that the developer has been experiencing such as errors and so on. I have completed the web application wiki page which explain the module and controller classes added into the system with detailing each methods used.
 
