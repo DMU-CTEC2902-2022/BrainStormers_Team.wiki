@@ -25,6 +25,7 @@ This class has 2 attributes of Modules and Students which are classes within the
 
 ### ModuleDataInitaliser.cs
 
+This class is the data for the web application such as the models name, code and so on. This is a public class named ModuleDataInitaliser. This class has a protected override method named Seed with the context from the assignment2context class. The class has the courses and modules objects and attributes with the data added into the system e.g. CourseID, CourseName and so on.
 
 
 
