@@ -31,6 +31,8 @@ This class is the data for the web application such as the models name, code and
 
 ### Modules1Controller.cs
 
+This is the class made by the developer through the scaffolding and using 
+
 
 # Controllers
 
